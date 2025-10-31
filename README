@@ -1,0 +1,15 @@
+📦 Installation
+
+1. Clone this repository or copy the script files.
+2. Create and activate a virtual environment (recommended):
+   ```bash
+   python -m venv venv
+   source venv/bin/activate      # On macOS/Linux
+   venv\Scripts\activate         # On Windows
+
+
+
+ Uses **PyAutoGUI** to interact with your screen (mouse & keyboard automation)
+- Copies the latest chat messages automatically
+- Uses **Google Gemini AI** to generate a context-aware response
+- Pastes and sends the response back automatically
